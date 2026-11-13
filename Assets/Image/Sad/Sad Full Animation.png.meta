@@ -1,0 +1,1783 @@
+fileFormatVersion: 2
+guid: fa0cb503298037f4797f1342b2e0443e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3596349318269276434
+    second: Sad Full Animation_0
+  - first:
+      213: -1458762755331764155
+    second: Sad Full Animation_1
+  - first:
+      213: -5876327939135682827
+    second: Sad Full Animation_2
+  - first:
+      213: 2373222098231205639
+    second: Sad Full Animation_3
+  - first:
+      213: 8997602453713755028
+    second: Sad Full Animation_4
+  - first:
+      213: 2286842992972182673
+    second: Sad Full Animation_5
+  - first:
+      213: -6414490175591966466
+    second: Sad Full Animation_6
+  - first:
+      213: -1515338007479782894
+    second: Sad Full Animation_7
+  - first:
+      213: 5481635326255200141
+    second: Sad Full Animation_8
+  - first:
+      213: 3527603403330705855
+    second: Sad Full Animation_9
+  - first:
+      213: -6103429953135843481
+    second: Sad Full Animation_10
+  - first:
+      213: 715336301242577239
+    second: Sad Full Animation_11
+  - first:
+      213: -7621556749471433576
+    second: Sad Full Animation_12
+  - first:
+      213: -2217512899638950596
+    second: Sad Full Animation_13
+  - first:
+      213: -2691049543869840667
+    second: Sad Full Animation_14
+  - first:
+      213: 4438917481227310416
+    second: Sad Full Animation_15
+  - first:
+      213: -361298275840960654
+    second: Sad Full Animation_16
+  - first:
+      213: 5529226405100147006
+    second: Sad Full Animation_17
+  - first:
+      213: 4405988156364506370
+    second: Sad Full Animation_18
+  - first:
+      213: 5180954240228955155
+    second: Sad Full Animation_19
+  - first:
+      213: 5044555978954003786
+    second: Sad Full Animation_20
+  - first:
+      213: 8047019862300445062
+    second: Sad Full Animation_21
+  - first:
+      213: -8612136437341284963
+    second: Sad Full Animation_22
+  - first:
+      213: 3069813223017756165
+    second: Sad Full Animation_23
+  - first:
+      213: -8452900914153519415
+    second: Sad Full Animation_24
+  - first:
+      213: -8522044039039839290
+    second: Sad Full Animation_25
+  - first:
+      213: -2183555894298141303
+    second: Sad Full Animation_26
+  - first:
+      213: -3351262987821040795
+    second: Sad Full Animation_27
+  - first:
+      213: 210805157015369087
+    second: Sad Full Animation_28
+  - first:
+      213: 5695871288618695734
+    second: Sad Full Animation_29
+  - first:
+      213: 7496733030049972171
+    second: Sad Full Animation_30
+  - first:
+      213: 8524926060951999447
+    second: Sad Full Animation_31
+  - first:
+      213: -4470177042527451470
+    second: Sad Full Animation_32
+  - first:
+      213: -6234011662774655415
+    second: Sad Full Animation_33
+  - first:
+      213: -7637273603106405314
+    second: Sad Full Animation_34
+  - first:
+      213: 525275624988420396
+    second: Sad Full Animation_35
+  - first:
+      213: -9157570315504731621
+    second: Sad Full Animation_36
+  - first:
+      213: 8504877954141295636
+    second: Sad Full Animation_37
+  - first:
+      213: -3534787482643338373
+    second: Sad Full Animation_38
+  - first:
+      213: -5638626829248098713
+    second: Sad Full Animation_39
+  - first:
+      213: 6616143052272205903
+    second: Sad Full Animation_40
+  - first:
+      213: -9191338859437269850
+    second: Sad Full Animation_41
+  - first:
+      213: 2340493508259776913
+    second: Sad Full Animation_42
+  - first:
+      213: 3506494882024074911
+    second: Sad Full Animation_43
+  - first:
+      213: -8664579181211618995
+    second: Sad Full Animation_44
+  - first:
+      213: -2384761348142641337
+    second: Sad Full Animation_45
+  - first:
+      213: 112146750965514889
+    second: Sad Full Animation_46
+  - first:
+      213: 71417100799110777
+    second: Sad Full Animation_47
+  - first:
+      213: -5111304343259544362
+    second: Sad Full Animation_48
+  - first:
+      213: -9122157105246500721
+    second: Sad Full Animation_49
+  - first:
+      213: -4500999449153929079
+    second: Sad Full Animation_50
+  - first:
+      213: -4270403481350443768
+    second: Sad Full Animation_51
+  - first:
+      213: -8877671192893709940
+    second: Sad Full Animation_52
+  - first:
+      213: -7715489526979475352
+    second: Sad Full Animation_53
+  - first:
+      213: -7795489658576204423
+    second: Sad Full Animation_54
+  - first:
+      213: 8003208602325096594
+    second: Sad Full Animation_55
+  - first:
+      213: 1063723419644593870
+    second: Sad Full Animation_56
+  - first:
+      213: -1439220340970002128
+    second: Sad Full Animation_57
+  - first:
+      213: -4775819482405658887
+    second: Sad Full Animation_58
+  - first:
+      213: 1885551834842006602
+    second: Sad Full Animation_59
+  - first:
+      213: 3421502560997207174
+    second: Sad Full Animation_60
+  - first:
+      213: -6681153841323298156
+    second: Sad Full Animation_61
+  - first:
+      213: 1455297596528713710
+    second: Sad Full Animation_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sad Full Animation_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 420
+        width: 827
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee675c6953371ec0800000000000000
+      internalID: -3596349318269276434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_1
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 959
+        width: 44
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54051ecb00f61cbe0800000000000000
+      internalID: -1458762755331764155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_2
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 965
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f64d1c9fd6137ea0800000000000000
+      internalID: -5876327939135682827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_3
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 951
+        width: 33
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f9d2aace06fe020800000000000000
+      internalID: 2373222098231205639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_4
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 959
+        width: 71
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b9ac3a2c7eddc70800000000000000
+      internalID: 8997602453713755028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_5
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 963
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194b23df59f7cbf10800000000000000
+      internalID: 2286842992972182673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_6
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 929
+        width: 87
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef89b94bb272bf6a0800000000000000
+      internalID: -6414490175591966466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_7
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 943
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212f48d5c1078fae0800000000000000
+      internalID: -1515338007479782894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_8
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 947
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d877ca9494ea21c40800000000000000
+      internalID: 5481635326255200141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_9
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 897
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb95cf3fa9094f030800000000000000
+      internalID: 3527603403330705855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_10
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 892
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767ebd38bc24c4ba0800000000000000
+      internalID: -6103429953135843481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_11
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 427
+        width: 708
+        height: 515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751718273926de900800000000000000
+      internalID: 715336301242577239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_12
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 811
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c3640648aca3690800000000000000
+      internalID: -7621556749471433576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_13
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 747
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c358c2444cfc931e0800000000000000
+      internalID: -2217512899638950596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_14
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 517
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e249a892b877aad0800000000000000
+      internalID: -2691049543869840667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_15
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 507
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05553d74ee33a9d30800000000000000
+      internalID: 4438917481227310416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_16
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 497
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277d982e1296cfaf0800000000000000
+      internalID: -361298275840960654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_17
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 481
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3154bece12cbbc40800000000000000
+      internalID: 5529226405100147006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_18
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 479
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2054fa062e6352d30800000000000000
+      internalID: 4405988156364506370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_19
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 481
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314966e7e6276e740800000000000000
+      internalID: 5180954240228955155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_20
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 479
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4550278fecd10640800000000000000
+      internalID: 5044555978954003786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_21
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 471
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6894ee80ee1ccaf60800000000000000
+      internalID: 8047019862300445062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_22
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 455
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95131f0a8b8b7880800000000000000
+      internalID: -8612136437341284963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_23
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 463
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50635cc9cda2a9a20800000000000000
+      internalID: 3069813223017756165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_24
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 465
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c60e4a676341ba80800000000000000
+      internalID: -8452900914153519415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_25
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 463
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c39bc4291e9bb980800000000000000
+      internalID: -8522044039039839290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_26
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 463
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d162dab7372b1e0800000000000000
+      internalID: -2183555894298141303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_27
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 455
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b330e711ced71d0800000000000000
+      internalID: -3351262987821040795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_28
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 773
+        height: 441
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75b8b46c2eece200800000000000000
+      internalID: 210805157015369087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 422
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cb67c42cccb0f40800000000000000
+      internalID: 5695871288618695734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_30
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 431
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcff010b8feb90860800000000000000
+      internalID: 7496733030049972171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_31
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 429
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3938fd51f9e4670800000000000000
+      internalID: 8524926060951999447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_32
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 429
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b68b01f9adb6f1c0800000000000000
+      internalID: -4470177042527451470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_33
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 402
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946aca20c675c79a0800000000000000
+      internalID: -6234011662774655415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_34
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 0
+        width: 706
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34006a3f14f20690800000000000000
+      internalID: -7637273603106405314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_35
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 357
+        width: 63
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c292b9cd5672a4700800000000000000
+      internalID: 525275624988420396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_36
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 349
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1abda22156c9e080800000000000000
+      internalID: -9157570315504731621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_37
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 341
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41494a24075670670800000000000000
+      internalID: 8504877954141295636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_38
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 275
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7beb8c3389e1fec0800000000000000
+      internalID: -3534787482643338373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_39
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 319
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e0ea506c29fb1b0800000000000000
+      internalID: -5638626829248098713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_40
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 293
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f408add5d0341db50800000000000000
+      internalID: 6616143052272205903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_41
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 289
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac5ff0510ec17080800000000000000
+      internalID: -9191338859437269850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_42
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 167
+        width: 41
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1998eeef17a1b7020800000000000000
+      internalID: 2340493508259776913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_43
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 207
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e25c9548299a030800000000000000
+      internalID: 3506494882024074911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_44
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 193
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41f2af342b31c780800000000000000
+      internalID: -8664579181211618995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_45
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 33
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f40e95030a7eed0800000000000000
+      internalID: -2384761348142641337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_46
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 21
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982830630ec6e8100800000000000000
+      internalID: 112146750965514889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 19
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee40c8979bdf000800000000000000
+      internalID: 71417100799110777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_48
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 21
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d48a19d7cff019b0800000000000000
+      internalID: -5111304343259544362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_49
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 22
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f880a7ca176976180800000000000000
+      internalID: -9122157105246500721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_50
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 23
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98083fa29dc3981c0800000000000000
+      internalID: -4500999449153929079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_51
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 35
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80de386c8aa7cb4c0800000000000000
+      internalID: -4270403481350443768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_52
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 33
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c812ad2061d2cc480800000000000000
+      internalID: -8877671192893709940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_53
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 33
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868442457231de490800000000000000
+      internalID: -7715489526979475352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_54
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 15
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d8552357bd0d390800000000000000
+      internalID: -7795489658576204423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_55
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29810fc22db111f60800000000000000
+      internalID: 8003208602325096594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_56
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 29
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec60e2770da13ce00800000000000000
+      internalID: 1063723419644593870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_57
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 17
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03967f6a9bcd60ce0800000000000000
+      internalID: -1439220340970002128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_58
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 17
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe12dfeb71e8bdb0800000000000000
+      internalID: -4775819482405658887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_59
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4408595763da2a10800000000000000
+      internalID: 1885551834842006602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_60
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 16
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ce35a837e9b7f20800000000000000
+      internalID: 3421502560997207174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_61
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 17
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4923036caf5c743a0800000000000000
+      internalID: -6681153841323298156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sad Full Animation_62
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefd29b1471423410800000000000000
+      internalID: 1455297596528713710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sad Full Animation_0: -3596349318269276434
+      Sad Full Animation_1: -1458762755331764155
+      Sad Full Animation_10: -6103429953135843481
+      Sad Full Animation_11: 715336301242577239
+      Sad Full Animation_12: -7621556749471433576
+      Sad Full Animation_13: -2217512899638950596
+      Sad Full Animation_14: -2691049543869840667
+      Sad Full Animation_15: 4438917481227310416
+      Sad Full Animation_16: -361298275840960654
+      Sad Full Animation_17: 5529226405100147006
+      Sad Full Animation_18: 4405988156364506370
+      Sad Full Animation_19: 5180954240228955155
+      Sad Full Animation_2: -5876327939135682827
+      Sad Full Animation_20: 5044555978954003786
+      Sad Full Animation_21: 8047019862300445062
+      Sad Full Animation_22: -8612136437341284963
+      Sad Full Animation_23: 3069813223017756165
+      Sad Full Animation_24: -8452900914153519415
+      Sad Full Animation_25: -8522044039039839290
+      Sad Full Animation_26: -2183555894298141303
+      Sad Full Animation_27: -3351262987821040795
+      Sad Full Animation_28: 210805157015369087
+      Sad Full Animation_29: 5695871288618695734
+      Sad Full Animation_3: 2373222098231205639
+      Sad Full Animation_30: 7496733030049972171
+      Sad Full Animation_31: 8524926060951999447
+      Sad Full Animation_32: -4470177042527451470
+      Sad Full Animation_33: -6234011662774655415
+      Sad Full Animation_34: -7637273603106405314
+      Sad Full Animation_35: 525275624988420396
+      Sad Full Animation_36: -9157570315504731621
+      Sad Full Animation_37: 8504877954141295636
+      Sad Full Animation_38: -3534787482643338373
+      Sad Full Animation_39: -5638626829248098713
+      Sad Full Animation_4: 8997602453713755028
+      Sad Full Animation_40: 6616143052272205903
+      Sad Full Animation_41: -9191338859437269850
+      Sad Full Animation_42: 2340493508259776913
+      Sad Full Animation_43: 3506494882024074911
+      Sad Full Animation_44: -8664579181211618995
+      Sad Full Animation_45: -2384761348142641337
+      Sad Full Animation_46: 112146750965514889
+      Sad Full Animation_47: 71417100799110777
+      Sad Full Animation_48: -5111304343259544362
+      Sad Full Animation_49: -9122157105246500721
+      Sad Full Animation_5: 2286842992972182673
+      Sad Full Animation_50: -4500999449153929079
+      Sad Full Animation_51: -4270403481350443768
+      Sad Full Animation_52: -8877671192893709940
+      Sad Full Animation_53: -7715489526979475352
+      Sad Full Animation_54: -7795489658576204423
+      Sad Full Animation_55: 8003208602325096594
+      Sad Full Animation_56: 1063723419644593870
+      Sad Full Animation_57: -1439220340970002128
+      Sad Full Animation_58: -4775819482405658887
+      Sad Full Animation_59: 1885551834842006602
+      Sad Full Animation_6: -6414490175591966466
+      Sad Full Animation_60: 3421502560997207174
+      Sad Full Animation_61: -6681153841323298156
+      Sad Full Animation_62: 1455297596528713710
+      Sad Full Animation_7: -1515338007479782894
+      Sad Full Animation_8: 5481635326255200141
+      Sad Full Animation_9: 3527603403330705855
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3005 @@
+fileFormatVersion: 2
+guid: 4f8101c810a61b849bab6e55bb5d2fa9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8724484767598780362
+    second: Happy Full Animation_0
+  - first:
+      213: 6166810234488942135
+    second: Happy Full Animation_1
+  - first:
+      213: -1210013700018790885
+    second: Happy Full Animation_2
+  - first:
+      213: -5291388282588895260
+    second: Happy Full Animation_3
+  - first:
+      213: -3683557492637445006
+    second: Happy Full Animation_4
+  - first:
+      213: 7425654703882178904
+    second: Happy Full Animation_5
+  - first:
+      213: -2975519135231785259
+    second: Happy Full Animation_6
+  - first:
+      213: -4052370069441914267
+    second: Happy Full Animation_7
+  - first:
+      213: 5185038076962775783
+    second: Happy Full Animation_8
+  - first:
+      213: 4549691655826771226
+    second: Happy Full Animation_9
+  - first:
+      213: -3049622006128269281
+    second: Happy Full Animation_10
+  - first:
+      213: 6461289768653629571
+    second: Happy Full Animation_11
+  - first:
+      213: -3331415896778055580
+    second: Happy Full Animation_12
+  - first:
+      213: 4032400495453271789
+    second: Happy Full Animation_13
+  - first:
+      213: -3810327557671042080
+    second: Happy Full Animation_14
+  - first:
+      213: -8387020667334035779
+    second: Happy Full Animation_15
+  - first:
+      213: 6833899775109856366
+    second: Happy Full Animation_16
+  - first:
+      213: -1357036914333420558
+    second: Happy Full Animation_17
+  - first:
+      213: 1628160841304116244
+    second: Happy Full Animation_18
+  - first:
+      213: 4443682945687294075
+    second: Happy Full Animation_19
+  - first:
+      213: -6372119785889364109
+    second: Happy Full Animation_20
+  - first:
+      213: 8841403082102763214
+    second: Happy Full Animation_21
+  - first:
+      213: 5808767102279043993
+    second: Happy Full Animation_22
+  - first:
+      213: 414508634703711793
+    second: Happy Full Animation_23
+  - first:
+      213: 2496219364161482386
+    second: Happy Full Animation_24
+  - first:
+      213: 9216528781767735274
+    second: Happy Full Animation_25
+  - first:
+      213: 2538335335892254083
+    second: Happy Full Animation_26
+  - first:
+      213: -6496444600170039516
+    second: Happy Full Animation_27
+  - first:
+      213: -3657288174704466247
+    second: Happy Full Animation_28
+  - first:
+      213: -2270108215973925548
+    second: Happy Full Animation_29
+  - first:
+      213: -4382164621306342357
+    second: Happy Full Animation_30
+  - first:
+      213: 2367225087229237751
+    second: Happy Full Animation_31
+  - first:
+      213: -8583348599567198076
+    second: Happy Full Animation_32
+  - first:
+      213: 4685387582939541242
+    second: Happy Full Animation_33
+  - first:
+      213: -2725476641982783563
+    second: Happy Full Animation_34
+  - first:
+      213: -5601997047413913309
+    second: Happy Full Animation_35
+  - first:
+      213: 8352716049747198011
+    second: Happy Full Animation_36
+  - first:
+      213: 2017323112505227283
+    second: Happy Full Animation_37
+  - first:
+      213: 7474451971455044966
+    second: Happy Full Animation_38
+  - first:
+      213: -6478144540684798187
+    second: Happy Full Animation_39
+  - first:
+      213: 6682411372263588510
+    second: Happy Full Animation_40
+  - first:
+      213: -1578542856487553358
+    second: Happy Full Animation_41
+  - first:
+      213: 3890723771842195033
+    second: Happy Full Animation_42
+  - first:
+      213: -3385824664869936362
+    second: Happy Full Animation_43
+  - first:
+      213: -4818092837939899877
+    second: Happy Full Animation_44
+  - first:
+      213: 2441227608460495361
+    second: Happy Full Animation_45
+  - first:
+      213: 4576190539312326882
+    second: Happy Full Animation_46
+  - first:
+      213: -9074556433382104151
+    second: Happy Full Animation_47
+  - first:
+      213: 2513525288705880163
+    second: Happy Full Animation_48
+  - first:
+      213: -5041987032621247726
+    second: Happy Full Animation_49
+  - first:
+      213: 4770313164865998412
+    second: Happy Full Animation_50
+  - first:
+      213: -4226177604873691021
+    second: Happy Full Animation_51
+  - first:
+      213: 1084827837582547858
+    second: Happy Full Animation_52
+  - first:
+      213: 8371189570610588992
+    second: Happy Full Animation_53
+  - first:
+      213: 6807258899866810019
+    second: Happy Full Animation_54
+  - first:
+      213: -1139591825136028106
+    second: Happy Full Animation_55
+  - first:
+      213: 7085077754126244094
+    second: Happy Full Animation_56
+  - first:
+      213: 9214511331737625170
+    second: Happy Full Animation_57
+  - first:
+      213: -4800620447390610530
+    second: Happy Full Animation_58
+  - first:
+      213: -8704835122292823607
+    second: Happy Full Animation_59
+  - first:
+      213: -5657033317753830775
+    second: Happy Full Animation_60
+  - first:
+      213: 3183079718030615234
+    second: Happy Full Animation_61
+  - first:
+      213: 3224307040005609104
+    second: Happy Full Animation_62
+  - first:
+      213: -6923139452066411866
+    second: Happy Full Animation_63
+  - first:
+      213: -3144330641217610201
+    second: Happy Full Animation_64
+  - first:
+      213: 973917087438513392
+    second: Happy Full Animation_65
+  - first:
+      213: -4230160771503589674
+    second: Happy Full Animation_66
+  - first:
+      213: 2177386869716355576
+    second: Happy Full Animation_67
+  - first:
+      213: 8038501842387340646
+    second: Happy Full Animation_68
+  - first:
+      213: 8640694766248754556
+    second: Happy Full Animation_69
+  - first:
+      213: -1896791802135218857
+    second: Happy Full Animation_70
+  - first:
+      213: 5691056493248131323
+    second: Happy Full Animation_71
+  - first:
+      213: -2546658974465412097
+    second: Happy Full Animation_72
+  - first:
+      213: -2016364101454152161
+    second: Happy Full Animation_73
+  - first:
+      213: 3636811374008027235
+    second: Happy Full Animation_74
+  - first:
+      213: 3777967048424494373
+    second: Happy Full Animation_75
+  - first:
+      213: 189996388739529983
+    second: Happy Full Animation_76
+  - first:
+      213: 1513210776326526211
+    second: Happy Full Animation_77
+  - first:
+      213: -4254866165443705039
+    second: Happy Full Animation_78
+  - first:
+      213: 3264947541503468045
+    second: Happy Full Animation_79
+  - first:
+      213: -1884034507176554677
+    second: Happy Full Animation_80
+  - first:
+      213: 4167910765247460031
+    second: Happy Full Animation_81
+  - first:
+      213: 53207527006258751
+    second: Happy Full Animation_82
+  - first:
+      213: -6929510576907446014
+    second: Happy Full Animation_83
+  - first:
+      213: 6837718585611893568
+    second: Happy Full Animation_84
+  - first:
+      213: 1827962872192568474
+    second: Happy Full Animation_85
+  - first:
+      213: 6174317042333739917
+    second: Happy Full Animation_86
+  - first:
+      213: -4687769513343868655
+    second: Happy Full Animation_87
+  - first:
+      213: -9090891704678797629
+    second: Happy Full Animation_88
+  - first:
+      213: 8995709159177881560
+    second: Happy Full Animation_89
+  - first:
+      213: -8478558964829054958
+    second: Happy Full Animation_90
+  - first:
+      213: -5974979938877768301
+    second: Happy Full Animation_91
+  - first:
+      213: 3407876073191333044
+    second: Happy Full Animation_92
+  - first:
+      213: -6056960306895162356
+    second: Happy Full Animation_93
+  - first:
+      213: -8377494074825668298
+    second: Happy Full Animation_94
+  - first:
+      213: 7260861802148525950
+    second: Happy Full Animation_95
+  - first:
+      213: 4492865490066745654
+    second: Happy Full Animation_96
+  - first:
+      213: -1078672922348493801
+    second: Happy Full Animation_97
+  - first:
+      213: 5213932996342611447
+    second: Happy Full Animation_98
+  - first:
+      213: 8049396321991547670
+    second: Happy Full Animation_99
+  - first:
+      213: 1305056765067370499
+    second: Happy Full Animation_100
+  - first:
+      213: -4026639735061180246
+    second: Happy Full Animation_101
+  - first:
+      213: 3281516011038335618
+    second: Happy Full Animation_102
+  - first:
+      213: 5929457954569414064
+    second: Happy Full Animation_103
+  - first:
+      213: 7927502476185534755
+    second: Happy Full Animation_104
+  - first:
+      213: -4847728980690027716
+    second: Happy Full Animation_105
+  - first:
+      213: 3421065085605217699
+    second: Happy Full Animation_106
+  - first:
+      213: 30803021678805671
+    second: Happy Full Animation_107
+  - first:
+      213: 8168004028635030351
+    second: Happy Full Animation_108
+  - first:
+      213: 6017130033228490906
+    second: Happy Full Animation_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy Full Animation_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 977
+        width: 71
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf180dfba8931970800000000000000
+      internalID: 8724484767598780362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_1
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 998
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ee4ff2c39e49550800000000000000
+      internalID: 6166810234488942135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_2
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 886
+        width: 139
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e160563fa253fe0800000000000000
+      internalID: -1210013700018790885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_3
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 996
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7ef9754663196b0800000000000000
+      internalID: -5291388282588895260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_4
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1012
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274dd9d0aff51ecc0800000000000000
+      internalID: -3683557492637445006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_5
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 961
+        width: 17
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8511b914c993d0760800000000000000
+      internalID: 7425654703882178904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_6
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 1015
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6c12a8c15d4b6d0800000000000000
+      internalID: -2975519135231785259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 399
+        width: 751
+        height: 610
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a5d7864e613c7c0800000000000000
+      internalID: -4052370069441914267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_8
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 999
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2ad34d8a4f4f740800000000000000
+      internalID: 5185038076962775783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_9
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 373
+        width: 753
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d0d17a470c32f30800000000000000
+      internalID: 4549691655826771226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_10
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 991
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18a28961f09da5d0800000000000000
+      internalID: -3049622006128269281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_11
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 993
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388277bafcc1ba950800000000000000
+      internalID: 6461289768653629571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_12
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 997
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460647974ee64c1d0800000000000000
+      internalID: -3331415896778055580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_13
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 977
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6f993d2e6f5f730800000000000000
+      internalID: 4032400495453271789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_14
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 977
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3c227364ffe1bc0800000000000000
+      internalID: -3810327557671042080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_15
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 967
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6f1bfa3215b9b80800000000000000
+      internalID: -8387020667334035779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_16
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 847
+        width: 107
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c7b0e43a3e6de50800000000000000
+      internalID: 6833899775109856366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_17
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 784
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f37016cd16da2de0800000000000000
+      internalID: -1357036914333420558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_18
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 783
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c0227a8a3689610800000000000000
+      internalID: 1628160841304116244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_19
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 753
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70172078122bad30800000000000000
+      internalID: 4443682945687294075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_20
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 750
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37783dfc0dea197a0800000000000000
+      internalID: -6372119785889364109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_21
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 719
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece67c86249f2ba70800000000000000
+      internalID: 8841403082102763214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_22
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 713
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b415247e2ec9050800000000000000
+      internalID: 5808767102279043993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_23
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 700
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ec8d73861a0c500800000000000000
+      internalID: 414508634703711793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_24
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 514
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29eeb42494a54a220800000000000000
+      internalID: 2496219364161482386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_25
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 529
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7fd638810b7ef70800000000000000
+      internalID: 9216528781767735274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_26
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 525
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dfda01a8af93320800000000000000
+      internalID: 2538335335892254083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_27
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 507
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4273cd74e0ef7d5a0800000000000000
+      internalID: -6496444600170039516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_28
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 510
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6e08148c3be3dc0800000000000000
+      internalID: -3657288174704466247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_29
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 463
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45dad29ea94fe70e0800000000000000
+      internalID: -2270108215973925548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_30
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 487
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2450cf9e7c6f23c0800000000000000
+      internalID: -4382164621306342357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_31
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 501
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f911bbbca21ad020800000000000000
+      internalID: 2367225087229237751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_32
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 501
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488537bdce1d1e880800000000000000
+      internalID: -8583348599567198076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_33
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 507
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe2324be27d50140800000000000000
+      internalID: 4685387582939541242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_34
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 487
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfddfe2f692d2ad0800000000000000
+      internalID: -2725476641982783563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_35
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 497
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3294b14bd55b142b0800000000000000
+      internalID: -5601997047413913309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_36
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 497
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30c2ee1efecae370800000000000000
+      internalID: 8352716049747198011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_37
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 497
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3183f0ebea8fefb10800000000000000
+      internalID: 2017323112505227283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_38
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 495
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dcb4977769ab760800000000000000
+      internalID: 7474451971455044966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_39
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 461
+        width: 57
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517b8d8ecd10916a0800000000000000
+      internalID: -6478144540684798187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_40
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 474
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e924dc6fcb1bcbc50800000000000000
+      internalID: 6682411372263588510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_41
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 485
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b63450b2a3e71ae0800000000000000
+      internalID: -1578542856487553358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_42
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 485
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e62d318a0aef530800000000000000
+      internalID: 3890723771842195033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_43
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 487
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613ebaaf7622301d0800000000000000
+      internalID: -3385824664869936362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_44
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 497
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b121dbb5712b22db0800000000000000
+      internalID: -4818092837939899877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_45
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 497
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a0a22639bf0e120800000000000000
+      internalID: 2441227608460495361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_46
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 479
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8e630cc05e18f30800000000000000
+      internalID: 4576190539312326882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_47
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 485
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3260eb003b01280800000000000000
+      internalID: -9074556433382104151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_48
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 467
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360764fcee5d1e220800000000000000
+      internalID: 2513525288705880163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_49
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 479
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2131c76e183470ab0800000000000000
+      internalID: -5041987032621247726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_50
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 479
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e053b9c8e833240800000000000000
+      internalID: 4770313164865998412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_51
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 477
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370eacf0cd99955c0800000000000000
+      internalID: -4226177604873691021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_52
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 487
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b109dab251e0f00800000000000000
+      internalID: 1084827837582547858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_53
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 443
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04de2bfdf807c2470800000000000000
+      internalID: 8371189570610588992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_54
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 469
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a67dac27ed387e50800000000000000
+      internalID: 6807258899866810019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_55
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 465
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636f3d9d54b5f20f0800000000000000
+      internalID: -1139591825136028106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_56
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 469
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef897b4dda0435260800000000000000
+      internalID: 7085077754126244094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_57
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 468
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25268035c3580ef70800000000000000
+      internalID: 9214511331737625170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_58
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 467
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b4ecb4325c06db0800000000000000
+      internalID: -4800620447390610530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_59
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 447
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c964639396323780800000000000000
+      internalID: -8704835122292823607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_60
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 455
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982cbb47b2e2e71b0800000000000000
+      internalID: -5657033317753830775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_61
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 455
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c227fc83229c2c20800000000000000
+      internalID: 3183079718030615234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_62
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 455
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09653567b2a0fbc20800000000000000
+      internalID: 3224307040005609104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_63
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 445
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aac61549511cef90800000000000000
+      internalID: -6923139452066411866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_64
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 449
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e19d1f0f71d54d0800000000000000
+      internalID: -3144330641217610201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_65
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 433
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4a4755e6c048d00800000000000000
+      internalID: 973917087438513392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_66
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 453
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d67cbfc0337b45c0800000000000000
+      internalID: -4230160771503589674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_67
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 446
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f90b0c52d1a73e10800000000000000
+      internalID: 2177386869716355576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_68
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 447
+        width: 35
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d02d9f5de7e8f60800000000000000
+      internalID: 8038501842387340646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_69
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 437
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d75da0c1ae9e770800000000000000
+      internalID: 8640694766248754556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_70
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 447
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7557bd4d7ed3da5e0800000000000000
+      internalID: -1896791802135218857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_71
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 383
+        width: 72
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf03cb46ab1bafe40800000000000000
+      internalID: 5691056493248131323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_72
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 439
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3bdeec72378acd0800000000000000
+      internalID: -2546658974465412097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_73
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 405
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1eb9fa688f6404e0800000000000000
+      internalID: -2016364101454152161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_74
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 413
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36849de0dac887230800000000000000
+      internalID: 3636811374008027235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_75
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 408
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525197693090e6430800000000000000
+      internalID: 3777967048424494373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_76
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 417
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc3d6b75b003a200800000000000000
+      internalID: 189996388739529983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_77
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 423
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3055c390f21000510800000000000000
+      internalID: 1513210776326526211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_78
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 423
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13746e904cda3f4c0800000000000000
+      internalID: -4254866165443705039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 773
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0269959d7c6f4d20800000000000000
+      internalID: 3264947541503468045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 327
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fc92709909ad5e0800000000000000
+      internalID: -1884034507176554677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_81
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 365
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2f91a22c467d930800000000000000
+      internalID: 4167910765247460031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_82
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 341
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36c592c6f70db000800000000000000
+      internalID: 53207527006258751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_83
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 0
+        width: 696
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2099e1c28de65df90800000000000000
+      internalID: -6929510576907446014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_84
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 385
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bbb7963d474ee50800000000000000
+      internalID: 6837718585611893568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_85
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 354
+        width: 45
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c04ab1c8a3e5910800000000000000
+      internalID: 1827962872192568474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_86
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 311
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b61f613a49fa550800000000000000
+      internalID: 6174317042333739917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_87
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 319
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111ab38e672b1feb0800000000000000
+      internalID: -4687769513343868655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_88
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 309
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce2313092aa6d180800000000000000
+      internalID: -9090891704678797629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_89
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 292
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d78687a1dd27dc70800000000000000
+      internalID: 8995709159177881560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_90
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 263
+        width: 53
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2181926fa8b165a80800000000000000
+      internalID: -8478558964829054958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_91
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 257
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39dfa13076b941da0800000000000000
+      internalID: -5974979938877768301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_92
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 189
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc5f1d9b353b4f20800000000000000
+      internalID: 3407876073191333044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_93
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 168
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c047fd821ba51fba0800000000000000
+      internalID: -6056960306895162356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_94
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 173
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639831a56892dbb80800000000000000
+      internalID: -8377494074825668298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_95
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77f340e653c3c460800000000000000
+      internalID: 7260861802148525950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_96
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 127
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6392a07eb5dd95e30800000000000000
+      internalID: 4492865490066745654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_97
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 17
+        width: 63
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714e59231b8c701f0800000000000000
+      internalID: -1078672922348493801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_98
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 29
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd70b18f6c9b5840800000000000000
+      internalID: 5213932996342611447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_99
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 13
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b54acae4335bf60800000000000000
+      internalID: 8049396321991547670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_100
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 21
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300af8d963e7c1210800000000000000
+      internalID: 1305056765067370499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_101
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 13
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa09439be708e18c0800000000000000
+      internalID: -4026639735061180246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_102
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 39
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28262b20d694a8d20800000000000000
+      internalID: 3281516011038335618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_103
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 17
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b569b4189aa94250800000000000000
+      internalID: 5929457954569414064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_104
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 21
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32181191085240e60800000000000000
+      internalID: 7927502476185534755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_105
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 15
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bba9a2d2869bcb0800000000000000
+      internalID: -4847728980690027716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_106
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a58dfcd1901a7f20800000000000000
+      internalID: 3421065085605217699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_107
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 21
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a28c2d5f2f6d6000800000000000000
+      internalID: 30803021678805671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_108
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 11
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4320ca53649a5170800000000000000
+      internalID: 8168004028635030351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy Full Animation_109
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 7
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a982be592e3218350800000000000000
+      internalID: 6017130033228490906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy Full Animation_0: 8724484767598780362
+      Happy Full Animation_1: 6166810234488942135
+      Happy Full Animation_10: -3049622006128269281
+      Happy Full Animation_100: 1305056765067370499
+      Happy Full Animation_101: -4026639735061180246
+      Happy Full Animation_102: 3281516011038335618
+      Happy Full Animation_103: 5929457954569414064
+      Happy Full Animation_104: 7927502476185534755
+      Happy Full Animation_105: -4847728980690027716
+      Happy Full Animation_106: 3421065085605217699
+      Happy Full Animation_107: 30803021678805671
+      Happy Full Animation_108: 8168004028635030351
+      Happy Full Animation_109: 6017130033228490906
+      Happy Full Animation_11: 6461289768653629571
+      Happy Full Animation_12: -3331415896778055580
+      Happy Full Animation_13: 4032400495453271789
+      Happy Full Animation_14: -3810327557671042080
+      Happy Full Animation_15: -8387020667334035779
+      Happy Full Animation_16: 6833899775109856366
+      Happy Full Animation_17: -1357036914333420558
+      Happy Full Animation_18: 1628160841304116244
+      Happy Full Animation_19: 4443682945687294075
+      Happy Full Animation_2: -1210013700018790885
+      Happy Full Animation_20: -6372119785889364109
+      Happy Full Animation_21: 8841403082102763214
+      Happy Full Animation_22: 5808767102279043993
+      Happy Full Animation_23: 414508634703711793
+      Happy Full Animation_24: 2496219364161482386
+      Happy Full Animation_25: 9216528781767735274
+      Happy Full Animation_26: 2538335335892254083
+      Happy Full Animation_27: -6496444600170039516
+      Happy Full Animation_28: -3657288174704466247
+      Happy Full Animation_29: -2270108215973925548
+      Happy Full Animation_3: -5291388282588895260
+      Happy Full Animation_30: -4382164621306342357
+      Happy Full Animation_31: 2367225087229237751
+      Happy Full Animation_32: -8583348599567198076
+      Happy Full Animation_33: 4685387582939541242
+      Happy Full Animation_34: -2725476641982783563
+      Happy Full Animation_35: -5601997047413913309
+      Happy Full Animation_36: 8352716049747198011
+      Happy Full Animation_37: 2017323112505227283
+      Happy Full Animation_38: 7474451971455044966
+      Happy Full Animation_39: -6478144540684798187
+      Happy Full Animation_4: -3683557492637445006
+      Happy Full Animation_40: 6682411372263588510
+      Happy Full Animation_41: -1578542856487553358
+      Happy Full Animation_42: 3890723771842195033
+      Happy Full Animation_43: -3385824664869936362
+      Happy Full Animation_44: -4818092837939899877
+      Happy Full Animation_45: 2441227608460495361
+      Happy Full Animation_46: 4576190539312326882
+      Happy Full Animation_47: -9074556433382104151
+      Happy Full Animation_48: 2513525288705880163
+      Happy Full Animation_49: -5041987032621247726
+      Happy Full Animation_5: 7425654703882178904
+      Happy Full Animation_50: 4770313164865998412
+      Happy Full Animation_51: -4226177604873691021
+      Happy Full Animation_52: 1084827837582547858
+      Happy Full Animation_53: 8371189570610588992
+      Happy Full Animation_54: 6807258899866810019
+      Happy Full Animation_55: -1139591825136028106
+      Happy Full Animation_56: 7085077754126244094
+      Happy Full Animation_57: 9214511331737625170
+      Happy Full Animation_58: -4800620447390610530
+      Happy Full Animation_59: -8704835122292823607
+      Happy Full Animation_6: -2975519135231785259
+      Happy Full Animation_60: -5657033317753830775
+      Happy Full Animation_61: 3183079718030615234
+      Happy Full Animation_62: 3224307040005609104
+      Happy Full Animation_63: -6923139452066411866
+      Happy Full Animation_64: -3144330641217610201
+      Happy Full Animation_65: 973917087438513392
+      Happy Full Animation_66: -4230160771503589674
+      Happy Full Animation_67: 2177386869716355576
+      Happy Full Animation_68: 8038501842387340646
+      Happy Full Animation_69: 8640694766248754556
+      Happy Full Animation_7: -4052370069441914267
+      Happy Full Animation_70: -1896791802135218857
+      Happy Full Animation_71: 5691056493248131323
+      Happy Full Animation_72: -2546658974465412097
+      Happy Full Animation_73: -2016364101454152161
+      Happy Full Animation_74: 3636811374008027235
+      Happy Full Animation_75: 3777967048424494373
+      Happy Full Animation_76: 189996388739529983
+      Happy Full Animation_77: 1513210776326526211
+      Happy Full Animation_78: -4254866165443705039
+      Happy Full Animation_79: 3264947541503468045
+      Happy Full Animation_8: 5185038076962775783
+      Happy Full Animation_80: -1884034507176554677
+      Happy Full Animation_81: 4167910765247460031
+      Happy Full Animation_82: 53207527006258751
+      Happy Full Animation_83: -6929510576907446014
+      Happy Full Animation_84: 6837718585611893568
+      Happy Full Animation_85: 1827962872192568474
+      Happy Full Animation_86: 6174317042333739917
+      Happy Full Animation_87: -4687769513343868655
+      Happy Full Animation_88: -9090891704678797629
+      Happy Full Animation_89: 8995709159177881560
+      Happy Full Animation_9: 4549691655826771226
+      Happy Full Animation_90: -8478558964829054958
+      Happy Full Animation_91: -5974979938877768301
+      Happy Full Animation_92: 3407876073191333044
+      Happy Full Animation_93: -6056960306895162356
+      Happy Full Animation_94: -8377494074825668298
+      Happy Full Animation_95: 7260861802148525950
+      Happy Full Animation_96: 4492865490066745654
+      Happy Full Animation_97: -1078672922348493801
+      Happy Full Animation_98: 5213932996342611447
+      Happy Full Animation_99: 8049396321991547670
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
