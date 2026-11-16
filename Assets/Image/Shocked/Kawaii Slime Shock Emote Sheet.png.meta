@@ -1,0 +1,475 @@
+fileFormatVersion: 2
+guid: 009b922e67d2f3540930706a3c504acb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5877499087453592390
+    second: Kawaii Slime Shock Emote Sheet_0
+  - first:
+      213: -4822296189032916182
+    second: Kawaii Slime Shock Emote Sheet_1
+  - first:
+      213: 1680825956876248826
+    second: Kawaii Slime Shock Emote Sheet_2
+  - first:
+      213: -798409550587542594
+    second: Kawaii Slime Shock Emote Sheet_3
+  - first:
+      213: -4421703711410154447
+    second: Kawaii Slime Shock Emote Sheet_4
+  - first:
+      213: 6016586821901627890
+    second: Kawaii Slime Shock Emote Sheet_5
+  - first:
+      213: -2985974525699545255
+    second: Kawaii Slime Shock Emote Sheet_6
+  - first:
+      213: -4724757646580744920
+    second: Kawaii Slime Shock Emote Sheet_7
+  - first:
+      213: -3981450617805773246
+    second: Kawaii Slime Shock Emote Sheet_8
+  - first:
+      213: -1739310172495162558
+    second: Kawaii Slime Shock Emote Sheet_9
+  - first:
+      213: 8231428791175699291
+    second: Kawaii Slime Shock Emote Sheet_10
+  - first:
+      213: -5249825861135836317
+    second: Kawaii Slime Shock Emote Sheet_11
+  - first:
+      213: -9068389318657154605
+    second: Kawaii Slime Shock Emote Sheet_12
+  - first:
+      213: -459500296802393005
+    second: Kawaii Slime Shock Emote Sheet_13
+  - first:
+      213: 6366637701514610195
+    second: Kawaii Slime Shock Emote Sheet_14
+  - first:
+      213: -2862078674973477394
+    second: Kawaii Slime Shock Emote Sheet_15
+  - first:
+      213: 2011610839881924059
+    second: Kawaii Slime Shock Emote Sheet_16
+  - first:
+      213: 7115034766636144509
+    second: Kawaii Slime Shock Emote Sheet_17
+  - first:
+      213: 7979013091955616676
+    second: Kawaii Slime Shock Emote Sheet_18
+  - first:
+      213: 5629409533264185614
+    second: Kawaii Slime Shock Emote Sheet_19
+  - first:
+      213: 7499540632640360873
+    second: Kawaii Slime Shock Emote Sheet_20
+  - first:
+      213: -7181400738721062149
+    second: Kawaii Slime Shock Emote Sheet_21
+  - first:
+      213: -8535068084028944575
+    second: Kawaii Slime Shock Emote Sheet_22
+  - first:
+      213: -4943417075066919782
+    second: Kawaii Slime Shock Emote Sheet_23
+  - first:
+      213: 8946485945418643330
+    second: Kawaii Slime Shock Emote Sheet_24
+  - first:
+      213: -4223582655597279622
+    second: Kawaii Slime Shock Emote Sheet_25
+  - first:
+      213: -5108157936726467164
+    second: Kawaii Slime Shock Emote Sheet_26
+  - first:
+      213: 4826134052899937634
+    second: Kawaii Slime Shock Emote Sheet_27
+  - first:
+      213: 6107233541185340976
+    second: Kawaii Slime Shock Emote Sheet_28
+  - first:
+      213: -3182021169894709964
+    second: Kawaii Slime Shock Emote Sheet_29
+  - first:
+      213: 2974783770181210166
+    second: Kawaii Slime Shock Emote Sheet_30
+  - first:
+      213: 3775507221665040977
+    second: Kawaii Slime Shock Emote Sheet_31
+  - first:
+      213: -1176684849692231493
+    second: Kawaii Slime Shock Emote Sheet_32
+  - first:
+      213: 4896651160452478594
+    second: Kawaii Slime Shock Emote Sheet_33
+  - first:
+      213: 3517391418862345131
+    second: Kawaii Slime Shock Emote Sheet_34
+  - first:
+      213: 7153192005488512411
+    second: Kawaii Slime Shock Emote Sheet_35
+  - first:
+      213: 8299098342677318375
+    second: Kawaii Slime Shock Emote Sheet_36
+  - first:
+      213: -5662320230851877020
+    second: Kawaii Slime Shock Emote Sheet_37
+  - first:
+      213: 8927767554481315047
+    second: Kawaii Slime Shock Emote Sheet_38
+  - first:
+      213: 8928397265701875802
+    second: Kawaii Slime Shock Emote Sheet_39
+  - first:
+      213: 3611550560397847606
+    second: Kawaii Slime Shock Emote Sheet_40
+  - first:
+      213: -8176338898366670305
+    second: Kawaii Slime Shock Emote Sheet_41
+  - first:
+      213: -1674837999053661772
+    second: Kawaii Slime Shock Emote Sheet_42
+  - first:
+      213: 8574349033252850571
+    second: Kawaii Slime Shock Emote Sheet_43
+  - first:
+      213: 6579429286042331798
+    second: Kawaii Slime Shock Emote Sheet_44
+  - first:
+      213: 4869146573672514293
+    second: Kawaii Slime Shock Emote Sheet_45
+  - first:
+      213: -6207961554979984570
+    second: Kawaii Slime Shock Emote Sheet_46
+  - first:
+      213: 6966997352058741050
+    second: Kawaii Slime Shock Emote Sheet_47
+  - first:
+      213: -5849276167498298691
+    second: Kawaii Slime Shock Emote Sheet_48
+  - first:
+      213: -9077638802024322877
+    second: Kawaii Slime Shock Emote Sheet_49
+  - first:
+      213: -3473693109116054597
+    second: Kawaii Slime Shock Emote Sheet_50
+  - first:
+      213: 3364093548740641442
+    second: Kawaii Slime Shock Emote Sheet_51
+  - first:
+      213: 4055799426099093278
+    second: Kawaii Slime Shock Emote Sheet_52
+  - first:
+      213: 6389120632962933620
+    second: Kawaii Slime Shock Emote Sheet_53
+  - first:
+      213: 5237211449472455480
+    second: Kawaii Slime Shock Emote Sheet_54
+  - first:
+      213: 6148796684508230757
+    second: Kawaii Slime Shock Emote Sheet_55
+  - first:
+      213: 452696540270753289
+    second: Kawaii Slime Shock Emote Sheet_56
+  - first:
+      213: -6257392018553252149
+    second: Kawaii Slime Shock Emote Sheet_57
+  - first:
+      213: 8413936727976339798
+    second: Kawaii Slime Shock Emote Sheet_58
+  - first:
+      213: -9025222413016860293
+    second: Kawaii Slime Shock Emote Sheet_59
+  - first:
+      213: 7229274523278739032
+    second: Kawaii Slime Shock Emote Sheet_60
+  - first:
+      213: -6599164961627987127
+    second: Kawaii Slime Shock Emote Sheet_61
+  - first:
+      213: -4556139960633570952
+    second: Kawaii Slime Shock Emote Sheet_62
+  - first:
+      213: -3809947721779576526
+    second: Kawaii Slime Shock Emote Sheet_63
+  - first:
+      213: 675394634856625260
+    second: Kawaii Slime Shock Emote Sheet_64
+  - first:
+      213: -1101338297864406221
+    second: Kawaii Slime Shock Emote Sheet_65
+  - first:
+      213: 1477070494540373491
+    second: Kawaii Slime Shock Emote Sheet_66
+  - first:
+      213: 1146976670275136829
+    second: Kawaii Slime Shock Emote Sheet_67
+  - first:
+      213: -8452263591180103010
+    second: Kawaii Slime Shock Emote Sheet_68
+  - first:
+      213: 7512006246751384742
+    second: Kawaii Slime Shock Emote Sheet_69
+  - first:
+      213: 8297346426829313529
+    second: Kawaii Slime Shock Emote Sheet_70
+  - first:
+      213: 8386346976065776936
+    second: Kawaii Slime Shock Emote Sheet_71
+  - first:
+      213: -8476170266329354713
+    second: Kawaii Slime Shock Emote Sheet_72
+  - first:
+      213: 2501874344476128985
+    second: Kawaii Slime Shock Emote Sheet_73
+  - first:
+      213: -3478486975674583408
+    second: Kawaii Slime Shock Emote Sheet_74
+  - first:
+      213: 796408354701234007
+    second: Kawaii Slime Shock Emote Sheet_75
+  - first:
+      213: -5608520292312279073
+    second: Kawaii Slime Shock Emote Sheet_76
+  - first:
+      213: -2186479697236927821
+    second: Kawaii Slime Shock Emote Sheet_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 522, z: 726, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kawaii Slime Shock Emote Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 512
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b9a5b9742119150800000000000000
+      internalID: 5877499087453592390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kawaii Slime Shock Emote Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 512
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b19fa6a23c31db0800000000000000
+      internalID: -4822296189032916182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kawaii Slime Shock Emote Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af66dd86d4e735710800000000000000
+      internalID: 1680825956876248826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kawaii Slime Shock Emote Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 0
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb343ff6eba7be4f0800000000000000
+      internalID: -798409550587542594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":740.0,"y":512.0},"gridSpriteOffset":{"x":55.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Kawaii Slime Shock Emote Sheet_0: 5877499087453592390
+      Kawaii Slime Shock Emote Sheet_1: -4822296189032916182
+      Kawaii Slime Shock Emote Sheet_2: 1680825956876248826
+      Kawaii Slime Shock Emote Sheet_3: -798409550587542594
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

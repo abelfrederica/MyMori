@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 0d26dd1b12645334696b7fd127f0b662
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2526996068773898793
+    second: Angry Pastel Slime Animation Sheet_0
+  - first:
+      213: 3513689413940071582
+    second: Angry Pastel Slime Animation Sheet_1
+  - first:
+      213: -7707205295264309073
+    second: Angry Pastel Slime Animation Sheet_2
+  - first:
+      213: 3902298451441599155
+    second: Angry Pastel Slime Animation Sheet_3
+  - first:
+      213: -4907659993667227669
+    second: Angry Pastel Slime Animation Sheet_4
+  - first:
+      213: 5725003023211754854
+    second: Angry Pastel Slime Animation Sheet_5
+  - first:
+      213: 2241783082094375053
+    second: Angry Pastel Slime Animation Sheet_6
+  - first:
+      213: 8765649599973578016
+    second: Angry Pastel Slime Animation Sheet_7
+  - first:
+      213: 4202347586419402641
+    second: Angry Pastel Slime Animation Sheet_8
+  - first:
+      213: -7839574755957444650
+    second: Angry Pastel Slime Animation Sheet_9
+  - first:
+      213: 4127431902522836598
+    second: Angry Pastel Slime Animation Sheet_10
+  - first:
+      213: -2613468040683552055
+    second: Angry Pastel Slime Animation Sheet_11
+  - first:
+      213: 3112743113473530725
+    second: Angry Pastel Slime Animation Sheet_12
+  - first:
+      213: 6546046096187488445
+    second: Angry Pastel Slime Animation Sheet_13
+  - first:
+      213: -6686729370672026853
+    second: Angry Pastel Slime Animation Sheet_14
+  - first:
+      213: -6234544348945315637
+    second: Angry Pastel Slime Animation Sheet_15
+  - first:
+      213: -6417374536700635049
+    second: Angry Pastel Slime Animation Sheet_16
+  - first:
+      213: -2214494397357283166
+    second: Angry Pastel Slime Animation Sheet_17
+  - first:
+      213: -1349177611902604334
+    second: Angry Pastel Slime Animation Sheet_18
+  - first:
+      213: -5863307986527748165
+    second: Angry Pastel Slime Animation Sheet_19
+  - first:
+      213: 4374514364081088213
+    second: Angry Pastel Slime Animation Sheet_20
+  - first:
+      213: 1110447752138757428
+    second: Angry Pastel Slime Animation Sheet_21
+  - first:
+      213: 8603625226766331426
+    second: Angry Pastel Slime Animation Sheet_22
+  - first:
+      213: -6377143289505771336
+    second: Angry Pastel Slime Animation Sheet_23
+  - first:
+      213: -6032533875681810504
+    second: Angry Pastel Slime Animation Sheet_24
+  - first:
+      213: 1556801272663876701
+    second: Angry Pastel Slime Animation Sheet_25
+  - first:
+      213: -522979279141648903
+    second: Angry Pastel Slime Animation Sheet_26
+  - first:
+      213: 8928734384928286617
+    second: Angry Pastel Slime Animation Sheet_27
+  - first:
+      213: -8097755772446034109
+    second: Angry Pastel Slime Animation Sheet_28
+  - first:
+      213: -7748057466096935098
+    second: Angry Pastel Slime Animation Sheet_29
+  - first:
+      213: 8389776057109660265
+    second: Angry Pastel Slime Animation Sheet_30
+  - first:
+      213: -1888037969669717306
+    second: Angry Pastel Slime Animation Sheet_31
+  - first:
+      213: 5357449343683336380
+    second: Angry Pastel Slime Animation Sheet_32
+  - first:
+      213: -5446279785359270906
+    second: Angry Pastel Slime Animation Sheet_33
+  - first:
+      213: 7795638777821891361
+    second: Angry Pastel Slime Animation Sheet_34
+  - first:
+      213: 5914386265890676025
+    second: Angry Pastel Slime Animation Sheet_35
+  - first:
+      213: 709418695753596831
+    second: Angry Pastel Slime Animation Sheet_36
+  - first:
+      213: 6266728280975693574
+    second: Angry Pastel Slime Animation Sheet_37
+  - first:
+      213: -3559805489911543024
+    second: Angry Pastel Slime Animation Sheet_38
+  - first:
+      213: -2867856001483721200
+    second: Angry Pastel Slime Animation Sheet_39
+  - first:
+      213: 2799499883499666960
+    second: Angry Pastel Slime Animation Sheet_40
+  - first:
+      213: 3798922796035953301
+    second: Angry Pastel Slime Animation Sheet_41
+  - first:
+      213: 3313920012302803442
+    second: Angry Pastel Slime Animation Sheet_42
+  - first:
+      213: -5951928346380627435
+    second: Angry Pastel Slime Animation Sheet_43
+  - first:
+      213: 4622123125014449101
+    second: Angry Pastel Slime Animation Sheet_44
+  - first:
+      213: -1622031629067904272
+    second: Angry Pastel Slime Animation Sheet_45
+  - first:
+      213: 4197105254172279927
+    second: Angry Pastel Slime Animation Sheet_46
+  - first:
+      213: -3627170188347206026
+    second: Angry Pastel Slime Animation Sheet_47
+  - first:
+      213: 4563919654751327783
+    second: Angry Pastel Slime Animation Sheet_48
+  - first:
+      213: -1722253073028413903
+    second: Angry Pastel Slime Animation Sheet_49
+  - first:
+      213: 926828688276376831
+    second: Angry Pastel Slime Animation Sheet_50
+  - first:
+      213: 4005294022797093599
+    second: Angry Pastel Slime Animation Sheet_51
+  - first:
+      213: 3656588036772939943
+    second: Angry Pastel Slime Animation Sheet_52
+  - first:
+      213: -3827183147956710320
+    second: Angry Pastel Slime Animation Sheet_53
+  - first:
+      213: 8451465220576882484
+    second: Angry Pastel Slime Animation Sheet_54
+  - first:
+      213: -8569934648688583964
+    second: Angry Pastel Slime Animation Sheet_55
+  - first:
+      213: -7529980758227043479
+    second: Angry Pastel Slime Animation Sheet_56
+  - first:
+      213: 3327748250575699609
+    second: Angry Pastel Slime Animation Sheet_57
+  - first:
+      213: -4911098539847094459
+    second: Angry Pastel Slime Animation Sheet_58
+  - first:
+      213: -946147535172479674
+    second: Angry Pastel Slime Animation Sheet_59
+  - first:
+      213: 1249402685525436024
+    second: Angry Pastel Slime Animation Sheet_60
+  - first:
+      213: 1055944609058506065
+    second: Angry Pastel Slime Animation Sheet_61
+  - first:
+      213: -2447237692135524063
+    second: Angry Pastel Slime Animation Sheet_62
+  - first:
+      213: 5932398920630838941
+    second: Angry Pastel Slime Animation Sheet_63
+  - first:
+      213: -6212523189112603293
+    second: Angry Pastel Slime Animation Sheet_64
+  - first:
+      213: 3038046337507637702
+    second: Angry Pastel Slime Animation Sheet_65
+  - first:
+      213: -8362258131793225026
+    second: Angry Pastel Slime Animation Sheet_66
+  - first:
+      213: 9043706359883748836
+    second: Angry Pastel Slime Animation Sheet_67
+  - first:
+      213: -2615803453266319638
+    second: Angry Pastel Slime Animation Sheet_68
+  - first:
+      213: 457506222270557189
+    second: Angry Pastel Slime Animation Sheet_69
+  - first:
+      213: -282244900936180810
+    second: Angry Pastel Slime Animation Sheet_70
+  - first:
+      213: -2001602631441619196
+    second: Angry Pastel Slime Animation Sheet_71
+  - first:
+      213: 6120985682705930283
+    second: Angry Pastel Slime Animation Sheet_72
+  - first:
+      213: -8971860302737346659
+    second: Angry Pastel Slime Animation Sheet_73
+  - first:
+      213: 5798146635830320088
+    second: Angry Pastel Slime Animation Sheet_74
+  - first:
+      213: -5274686528221930755
+    second: Angry Pastel Slime Animation Sheet_75
+  - first:
+      213: 8705020588569695065
+    second: Angry Pastel Slime Animation Sheet_76
+  - first:
+      213: 551270919625330751
+    second: Angry Pastel Slime Animation Sheet_77
+  - first:
+      213: 3410228188325031035
+    second: Angry Pastel Slime Animation Sheet_78
+  - first:
+      213: 4977227161793823303
+    second: Angry Pastel Slime Animation Sheet_79
+  - first:
+      213: -5084494050388714071
+    second: Angry Pastel Slime Animation Sheet_80
+  - first:
+      213: -281575230617152065
+    second: Angry Pastel Slime Animation Sheet_81
+  - first:
+      213: -5394385430349825401
+    second: Angry Pastel Slime Animation Sheet_82
+  - first:
+      213: -2842163769033841806
+    second: Angry Pastel Slime Animation Sheet_83
+  - first:
+      213: -3465248035925278362
+    second: Angry Pastel Slime Animation Sheet_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Angry Pastel Slime Animation Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 512
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92aa3143981b11320800000000000000
+      internalID: 2526996068773898793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angry Pastel Slime Animation Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 512
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cc2f8d7e123c030800000000000000
+      internalID: 3513689413940071582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angry Pastel Slime Animation Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0e2c45e918a0590800000000000000
+      internalID: -7707205295264309073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Angry Pastel Slime Animation Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 0
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2cbbd24cfb72630800000000000000
+      internalID: 3902298451441599155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cfa5d8fbac7f2364394dadf46eb8eefb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":740.0,"y":512.0},"gridSpriteOffset":{"x":55.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Angry Pastel Slime Animation Sheet_0: 2526996068773898793
+      Angry Pastel Slime Animation Sheet_1: 3513689413940071582
+      Angry Pastel Slime Animation Sheet_2: -7707205295264309073
+      Angry Pastel Slime Animation Sheet_3: 3902298451441599155
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

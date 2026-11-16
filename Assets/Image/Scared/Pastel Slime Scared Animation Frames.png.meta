@@ -1,0 +1,473 @@
+fileFormatVersion: 2
+guid: 910e286b3b11de545a1bacf89869f9c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3046634107321538693
+    second: Pastel Slime Scared Animation Frames_0
+  - first:
+      213: -1602769116873764266
+    second: Pastel Slime Scared Animation Frames_1
+  - first:
+      213: -1906952553038642327
+    second: Pastel Slime Scared Animation Frames_2
+  - first:
+      213: -6988014818496037828
+    second: Pastel Slime Scared Animation Frames_3
+  - first:
+      213: 5168702569974652209
+    second: Pastel Slime Scared Animation Frames_4
+  - first:
+      213: 6046453196124543574
+    second: Pastel Slime Scared Animation Frames_5
+  - first:
+      213: -7742531796378755549
+    second: Pastel Slime Scared Animation Frames_6
+  - first:
+      213: -6088963424548782752
+    second: Pastel Slime Scared Animation Frames_7
+  - first:
+      213: 8548428081079423025
+    second: Pastel Slime Scared Animation Frames_8
+  - first:
+      213: 3057123149136173782
+    second: Pastel Slime Scared Animation Frames_9
+  - first:
+      213: -5895578164429812408
+    second: Pastel Slime Scared Animation Frames_10
+  - first:
+      213: 1976844070277804101
+    second: Pastel Slime Scared Animation Frames_11
+  - first:
+      213: 8824578120965162041
+    second: Pastel Slime Scared Animation Frames_12
+  - first:
+      213: -3689821056747341638
+    second: Pastel Slime Scared Animation Frames_13
+  - first:
+      213: 3365458626304075771
+    second: Pastel Slime Scared Animation Frames_14
+  - first:
+      213: -3371795904487242063
+    second: Pastel Slime Scared Animation Frames_15
+  - first:
+      213: 8342249960201867886
+    second: Pastel Slime Scared Animation Frames_16
+  - first:
+      213: -3917196194815273017
+    second: Pastel Slime Scared Animation Frames_17
+  - first:
+      213: -6756213628214020594
+    second: Pastel Slime Scared Animation Frames_18
+  - first:
+      213: -1425006051991276498
+    second: Pastel Slime Scared Animation Frames_19
+  - first:
+      213: -7942221152595826724
+    second: Pastel Slime Scared Animation Frames_20
+  - first:
+      213: -2026603513944631889
+    second: Pastel Slime Scared Animation Frames_21
+  - first:
+      213: -1301129584174621988
+    second: Pastel Slime Scared Animation Frames_22
+  - first:
+      213: 8168503839423439204
+    second: Pastel Slime Scared Animation Frames_23
+  - first:
+      213: 5442151792595722509
+    second: Pastel Slime Scared Animation Frames_24
+  - first:
+      213: 7703996113287309245
+    second: Pastel Slime Scared Animation Frames_25
+  - first:
+      213: -8275699422415302336
+    second: Pastel Slime Scared Animation Frames_26
+  - first:
+      213: 7608956179332119729
+    second: Pastel Slime Scared Animation Frames_27
+  - first:
+      213: -4328690605466323723
+    second: Pastel Slime Scared Animation Frames_28
+  - first:
+      213: 1654189658989064371
+    second: Pastel Slime Scared Animation Frames_29
+  - first:
+      213: 2925805778499551614
+    second: Pastel Slime Scared Animation Frames_30
+  - first:
+      213: 1380146460283824678
+    second: Pastel Slime Scared Animation Frames_31
+  - first:
+      213: -622960275169836838
+    second: Pastel Slime Scared Animation Frames_32
+  - first:
+      213: -7586744863562255811
+    second: Pastel Slime Scared Animation Frames_33
+  - first:
+      213: 5664040373715521741
+    second: Pastel Slime Scared Animation Frames_34
+  - first:
+      213: 6674937468585309774
+    second: Pastel Slime Scared Animation Frames_35
+  - first:
+      213: -2134762593626606500
+    second: Pastel Slime Scared Animation Frames_36
+  - first:
+      213: -9051402768002085586
+    second: Pastel Slime Scared Animation Frames_37
+  - first:
+      213: -6581213472747054063
+    second: Pastel Slime Scared Animation Frames_38
+  - first:
+      213: -3088980056914059697
+    second: Pastel Slime Scared Animation Frames_39
+  - first:
+      213: -5076349183007136062
+    second: Pastel Slime Scared Animation Frames_40
+  - first:
+      213: 3906875891565697247
+    second: Pastel Slime Scared Animation Frames_41
+  - first:
+      213: -60645956614424654
+    second: Pastel Slime Scared Animation Frames_42
+  - first:
+      213: 8091727527570941847
+    second: Pastel Slime Scared Animation Frames_43
+  - first:
+      213: -2615564487923179404
+    second: Pastel Slime Scared Animation Frames_44
+  - first:
+      213: 5197973039675006669
+    second: Pastel Slime Scared Animation Frames_45
+  - first:
+      213: -8736198403229951099
+    second: Pastel Slime Scared Animation Frames_46
+  - first:
+      213: -5247381772237795791
+    second: Pastel Slime Scared Animation Frames_47
+  - first:
+      213: -6552058804405280535
+    second: Pastel Slime Scared Animation Frames_48
+  - first:
+      213: 7804216236109640051
+    second: Pastel Slime Scared Animation Frames_49
+  - first:
+      213: -6596675156861238552
+    second: Pastel Slime Scared Animation Frames_50
+  - first:
+      213: -8612079370847769740
+    second: Pastel Slime Scared Animation Frames_51
+  - first:
+      213: -1442291010310442768
+    second: Pastel Slime Scared Animation Frames_52
+  - first:
+      213: 4956475737161754454
+    second: Pastel Slime Scared Animation Frames_53
+  - first:
+      213: 6491399997351848708
+    second: Pastel Slime Scared Animation Frames_54
+  - first:
+      213: 127631580845342612
+    second: Pastel Slime Scared Animation Frames_55
+  - first:
+      213: -628685602362690362
+    second: Pastel Slime Scared Animation Frames_56
+  - first:
+      213: 8398670200402691122
+    second: Pastel Slime Scared Animation Frames_57
+  - first:
+      213: 39756292065495080
+    second: Pastel Slime Scared Animation Frames_58
+  - first:
+      213: 6855838530849316609
+    second: Pastel Slime Scared Animation Frames_59
+  - first:
+      213: 8131940591793852361
+    second: Pastel Slime Scared Animation Frames_60
+  - first:
+      213: -8840079874212716247
+    second: Pastel Slime Scared Animation Frames_61
+  - first:
+      213: 8557602176679973580
+    second: Pastel Slime Scared Animation Frames_62
+  - first:
+      213: 8371011356566746178
+    second: Pastel Slime Scared Animation Frames_63
+  - first:
+      213: -7911216385342697455
+    second: Pastel Slime Scared Animation Frames_64
+  - first:
+      213: -4021039290947233955
+    second: Pastel Slime Scared Animation Frames_65
+  - first:
+      213: -7608478899077148105
+    second: Pastel Slime Scared Animation Frames_66
+  - first:
+      213: 8115879362134436428
+    second: Pastel Slime Scared Animation Frames_67
+  - first:
+      213: -3329547829196746245
+    second: Pastel Slime Scared Animation Frames_68
+  - first:
+      213: -3136602417016007861
+    second: Pastel Slime Scared Animation Frames_69
+  - first:
+      213: 2713702971201760170
+    second: Pastel Slime Scared Animation Frames_70
+  - first:
+      213: 8393983832379683128
+    second: Pastel Slime Scared Animation Frames_71
+  - first:
+      213: 6230209208678374061
+    second: Pastel Slime Scared Animation Frames_72
+  - first:
+      213: 6321448406287936695
+    second: Pastel Slime Scared Animation Frames_73
+  - first:
+      213: -6593177222465192077
+    second: Pastel Slime Scared Animation Frames_74
+  - first:
+      213: 6788551365672871704
+    second: Pastel Slime Scared Animation Frames_75
+  - first:
+      213: -5256655945499424740
+    second: Pastel Slime Scared Animation Frames_76
+  - first:
+      213: -6798514035621096873
+    second: Pastel Slime Scared Animation Frames_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pastel Slime Scared Animation Frames_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 512
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5885d7f2491d74a20800000000000000
+      internalID: 3046634107321538693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Slime Scared Animation Frames_1
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 512
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652d5c3eaf1d1c9e0800000000000000
+      internalID: -1602769116873764266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Slime Scared Animation Frames_2
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9638b98a1c42985e0800000000000000
+      internalID: -1906952553038642327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pastel Slime Scared Animation Frames_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 0
+        width: 740
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cb062fb85950f90800000000000000
+      internalID: -6988014818496037828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 67839fc670a834642a41cc8ba8f9477b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":740.0,"y":512.0},"gridSpriteOffset":{"x":55.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pastel Slime Scared Animation Frames_0: 3046634107321538693
+      Pastel Slime Scared Animation Frames_1: -1602769116873764266
+      Pastel Slime Scared Animation Frames_2: -1906952553038642327
+      Pastel Slime Scared Animation Frames_3: -6988014818496037828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
