@@ -20,8 +20,62 @@ MonoBehaviour:
     rid: 5545879781280055450
   m_ActivePlatformGuid: 
   m_AdditionalPlatformBuildSettings: []
-  m_OverrideGlobalSceneList: 0
-  m_Scenes: []
+  m_OverrideGlobalSceneList: 1
+  m_Scenes:
+  - m_enabled: 1
+    m_path: Assets/Scenes/HomePage.unity
+    m_guid: 40556d3fdcd16604c8437f3dede76e44
+  - m_enabled: 1
+    m_path: Assets/Scenes/AnimationPage.unity
+    m_guid: 3d5b5a20850cf384b8e98ed4ffb08845
+  - m_enabled: 1
+    m_path: Assets/Scenes/ChapterPage.unity
+    m_guid: 218911aa3a97c1d469b2574b8e57d2a4
+  - m_enabled: 1
+    m_path: Assets/Scenes/ChatPage.unity
+    m_guid: 52b204db0fdb8144788f8fb81836b820
+  - m_enabled: 1
+    m_path: Assets/Scenes/CollectionPage.unity
+    m_guid: 9601670b33505cb4eaf1a9f0b08e64c1
+  - m_enabled: 1
+    m_path: Assets/Scenes/CosmeticsPage.unity
+    m_guid: 965032651ca650d42b3c5cabf5cb5378
+  - m_enabled: 1
+    m_path: Assets/Scenes/EggPage.unity
+    m_guid: e17f0455f2fe8ab4a9834a0aa0af89a1
+  - m_enabled: 1
+    m_path: Assets/Scenes/FirstPet.unity
+    m_guid: 48deb67463ce81444814ac6a417f89c8
+  - m_enabled: 1
+    m_path: Assets/Scenes/FoodPage.unity
+    m_guid: 5aab99973b4df644eac8c6c70c9465c5
+  - m_enabled: 1
+    m_path: Assets/Scenes/LoginPage.unity
+    m_guid: c34dd50166a9b0148847955f5e2150bf
+  - m_enabled: 1
+    m_path: Assets/Scenes/MemoryGameClosedPage.unity
+    m_guid: 5b7acd7747bf87c4db3de8ca87773914
+  - m_enabled: 1
+    m_path: Assets/Scenes/MemoryGameOpenPage.unity
+    m_guid: ea490087c8de7db42a95e6aae0d890ea
+  - m_enabled: 1
+    m_path: Assets/Scenes/MissionDailyPage.unity
+    m_guid: 2ec53acd103365447ab147548ff3aa6a
+  - m_enabled: 1
+    m_path: Assets/Scenes/OptionAPage.unity
+    m_guid: 4d328092225873f40894ffff7b1c679e
+  - m_enabled: 1
+    m_path: Assets/Scenes/OptionBPage.unity
+    m_guid: 744b97e2feddfab48af99cb1cc9a0ac1
+  - m_enabled: 1
+    m_path: Assets/Scenes/OptionCPage.unity
+    m_guid: 019567f0888369041b62ba089d402df0
+  - m_enabled: 1
+    m_path: Assets/Scenes/ShopPage.unity
+    m_guid: e48625c55ad09e04f918f8665e833696
+  - m_enabled: 1
+    m_path: Assets/Scenes/StoryPage.unity
+    m_guid: 99638a5ed7f5462478edfaae88b197c8
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
