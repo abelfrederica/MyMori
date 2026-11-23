@@ -5,8 +5,8 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
-    path: Assets/Scenes/EggScene.unity
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/HomePage.unity
@@ -14,6 +14,54 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/AnimationPage.unity
     guid: 3d5b5a20850cf384b8e98ed4ffb08845
+  - enabled: 1
+    path: Assets/Scenes/EggPage.unity
+    guid: e17f0455f2fe8ab4a9834a0aa0af89a1
+  - enabled: 1
+    path: Assets/Scenes/ChapterPage.unity
+    guid: 218911aa3a97c1d469b2574b8e57d2a4
+  - enabled: 1
+    path: Assets/Scenes/ChatPage.unity
+    guid: 52b204db0fdb8144788f8fb81836b820
+  - enabled: 1
+    path: Assets/Scenes/CollectionPage.unity
+    guid: 9601670b33505cb4eaf1a9f0b08e64c1
+  - enabled: 1
+    path: Assets/Scenes/CosmeticsPage.unity
+    guid: 965032651ca650d42b3c5cabf5cb5378
+  - enabled: 1
+    path: Assets/Scenes/FirstPet.unity
+    guid: 48deb67463ce81444814ac6a417f89c8
+  - enabled: 1
+    path: Assets/Scenes/FoodPage.unity
+    guid: 5aab99973b4df644eac8c6c70c9465c5
+  - enabled: 1
+    path: Assets/Scenes/LoginPage.unity
+    guid: c34dd50166a9b0148847955f5e2150bf
+  - enabled: 1
+    path: Assets/Scenes/MemoryGameClosedPage.unity
+    guid: 5b7acd7747bf87c4db3de8ca87773914
+  - enabled: 1
+    path: Assets/Scenes/MemoryGameOpenPage.unity
+    guid: ea490087c8de7db42a95e6aae0d890ea
+  - enabled: 1
+    path: Assets/Scenes/MissionDailyPage.unity
+    guid: 2ec53acd103365447ab147548ff3aa6a
+  - enabled: 1
+    path: Assets/Scenes/OptionAPage.unity
+    guid: 4d328092225873f40894ffff7b1c679e
+  - enabled: 1
+    path: Assets/Scenes/OptionBPage.unity
+    guid: 744b97e2feddfab48af99cb1cc9a0ac1
+  - enabled: 1
+    path: Assets/Scenes/OptionCPage.unity
+    guid: 019567f0888369041b62ba089d402df0
+  - enabled: 1
+    path: Assets/Scenes/ShopPage.unity
+    guid: e48625c55ad09e04f918f8665e833696
+  - enabled: 1
+    path: Assets/Scenes/StoryPage.unity
+    guid: 99638a5ed7f5462478edfaae88b197c8
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
