@@ -1177,6 +1177,7 @@ GameObject:
   - component: {fileID: 749340281}
   - component: {fileID: 749340280}
   - component: {fileID: 749340279}
+  - component: {fileID: 749340283}
   m_Layer: 5
   m_Name: SlimePet
   m_TagString: Untagged
@@ -1279,6 +1280,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 749340277}
   m_CullTransparentMesh: 1
+--- !u!114 &749340283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 749340277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4301647937cfefb479537f9582de9059, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeAnimationController
+  slimeAnimator: {fileID: 749340279}
+  idleInterval: 10
 --- !u!1 &780967093
 GameObject:
   m_ObjectHideFlags: 0

@@ -76,6 +76,15 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/StoryPage.unity
     m_guid: 99638a5ed7f5462478edfaae88b197c8
+  - m_enabled: 1
+    m_path: Assets/Scenes/SkipConffitmation.unity
+    m_guid: a9957e389a5165748858ac76915721da
+  - m_enabled: 1
+    m_path: Assets/Scenes/QuitConfirmMemoryPage.unity
+    m_guid: d0cbe5dfa2b2cbc45ba57715bd92d226
+  - m_enabled: 1
+    m_path: Assets/Scenes/MissionWeeklyPage.unity
+    m_guid: b88c3d04011d9fc4fbc122a4f686049d
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

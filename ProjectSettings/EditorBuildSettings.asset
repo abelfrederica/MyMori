@@ -62,6 +62,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/StoryPage.unity
     guid: 99638a5ed7f5462478edfaae88b197c8
+  - enabled: 1
+    path: Assets/Scenes/SkipConfirmation.unity
+    guid: a9957e389a5165748858ac76915721da
+  - enabled: 1
+    path: Assets/Scenes/QuitConfirmMemoryPage.unity
+    guid: d0cbe5dfa2b2cbc45ba57715bd92d226
+  - enabled: 1
+    path: Assets/Scenes/MissionWeeklyPage.unity
+    guid: b88c3d04011d9fc4fbc122a4f686049d
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -2595,7 +2595,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1102538067}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1449514663}
+        m_TargetAssemblyTypeName: SceneNavigation, Assembly-CSharp
+        m_MethodName: GoToAnimation
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1102538067
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2616,7 +2628,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7867019222708432563, guid: ca47e339b5df3c641bc9ba4a850b6545, type: 3}
+  m_Sprite: {fileID: -936900498145571692, guid: f96c16f48d05e3945887636f0c346677, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3634,6 +3646,7 @@ GameObject:
   - component: {fileID: 1352647808}
   - component: {fileID: 1352647807}
   - component: {fileID: 1352647806}
+  - component: {fileID: 1352647809}
   m_Layer: 5
   m_Name: PetSlime
   m_TagString: Untagged
@@ -3720,6 +3733,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1352647804}
   m_CullTransparentMesh: 1
+--- !u!114 &1352647809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1352647804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4301647937cfefb479537f9582de9059, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeAnimationController
+  slimeAnimator: {fileID: 1352647806}
+  idleInterval: 10
 --- !u!1 &1426152488
 GameObject:
   m_ObjectHideFlags: 0
@@ -4371,19 +4398,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1695020051}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1449514663}
-        m_TargetAssemblyTypeName: SceneNavigation, Assembly-CSharp
-        m_MethodName: GoToCosmetics
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1695020051
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4404,7 +4419,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -936900498145571692, guid: f96c16f48d05e3945887636f0c346677, type: 3}
+  m_Sprite: {fileID: -7867019222708432563, guid: ca47e339b5df3c641bc9ba4a850b6545, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

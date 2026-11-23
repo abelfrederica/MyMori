@@ -6992,6 +6992,7 @@ GameObject:
   - component: {fileID: 1962099867}
   - component: {fileID: 1962099866}
   - component: {fileID: 1962099865}
+  - component: {fileID: 1962099868}
   m_Layer: 5
   m_Name: PetSlime
   m_TagString: Untagged
@@ -7078,6 +7079,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1962099863}
   m_CullTransparentMesh: 1
+--- !u!114 &1962099868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1962099863}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4301647937cfefb479537f9582de9059, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeAnimationController
+  slimeAnimator: {fileID: 1962099865}
+  idleInterval: 10
 --- !u!1 &2053544065
 GameObject:
   m_ObjectHideFlags: 0
