@@ -86,6 +86,8 @@ public class SceneNavigation : MonoBehaviour
 
     public void GoToOptionC() => LoadScene("OptionCPage");
 
+    public void GoToStoryOptionC()
+    => LoadScene("StoryOptionCPage");
 
     // =================================
     // MEMORY GAME

@@ -71,6 +71,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MissionWeeklyPage.unity
     guid: b88c3d04011d9fc4fbc122a4f686049d
+  - enabled: 1
+    path: Assets/Scenes/StoryOptionCPage.unity
+    guid: e37d5dd1affd33042b339b40b7fe1bc6
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
